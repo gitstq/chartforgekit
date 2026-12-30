@@ -1,0 +1,11 @@
+{
+  "name": "ChartForgeKit",
+  "note": "原名 ChartForge 精确名已被 GitHub 仓库 Alfredo-ctrl/chartforge 占用，改名 ChartForgeKit，精确名搜索无命中；目录保留 chartforge；与已有项目功能不重复；41/41 测试全过，未设远程、未推送",
+  "progress": 100,
+  "slug": "chartforgekit",
+  "stage": "待发布",
+  "tests_passed": 41,
+  "tests_total": 41,
+  "topic": "SVG 图表生成：柱状图/折线图/饼图与环图、坐标轴刻度、图例、CLI",
+  "updated_at": "2026-12-30T11:57:41+08:00"
+}
